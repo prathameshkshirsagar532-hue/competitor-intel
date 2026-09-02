@@ -12,6 +12,7 @@
 
 </div>
 
+
 ---
 
 **AI-powered competitive intelligence, delivered as a case file.**
